@@ -1,3 +1,4 @@
+# Learning how to use git pull
 name = "Raphael"
 course = "Computer Science"
 print("Welcome to Git!")
