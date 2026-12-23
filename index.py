@@ -3,3 +3,4 @@ course = "Computer Science"
 print("Welcome to Git!")
 print("Name:", name)
 print("Course:", course)
+print("I am learning Git and Github")
