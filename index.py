@@ -6,3 +6,6 @@ print("Name:", name)
 print("Course:", course)
 print("I am learning Git and Github")
 print("Login feature is under development")
+
+print("Student Name:",name)
+print("Department:",course)
